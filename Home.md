@@ -5,7 +5,7 @@
 - ADD new versioning schema separated from ng-annotate versioning
   * To allow better handling of fixes and improvements in logic
 - ADD support for selecting and ignoring assets paths to process and passing options via rails configuration
-  * See (README)[README.md] for details
+  * See https://github.com/kikonen/ngannotate-rails for details
 
 ##v0.15.4.1
 - SAME ngannotate v0.15.4
