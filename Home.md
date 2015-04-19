@@ -1,5 +1,12 @@
 # Changelog
 
+##v1.0.0
+- BREAK Assets in paths containing "/vendor/" string are automatically ignored 
+- ADD new versioning schema separated from ng-annotate versioning
+  * To allow better handling of fixes and improvements in logic
+- ADD support for selecting and ignoring assets paths to process and passing options via rails configuration
+  * See (README)[README.md] for details
+
 ##v0.15.4.1
 - SAME ngannotate v0.15.4
 - ADD sprockets 3.x support
