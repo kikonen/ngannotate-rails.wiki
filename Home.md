@@ -1,5 +1,12 @@
 # Changelog
 
+##v1.0.2
+- SAME ngannotate v1.0.0
+- FIX Attempt to fix sprockets 3.0.0 compatibility issue
+
+##v1.0.1
+- ADD ngannotate v1.0.0
+
 ##v1.0.0
 - SAME ngannotate v0.15.4
 - BREAK Assets in paths containing "/vendor/" string are automatically ignored 
