@@ -1,5 +1,8 @@
 # Changelog
 
+##v1.0.3
+- ADD ngannotate v1.0.2
+
 ##v1.0.2
 - SAME ngannotate v1.0.0
 - FIX Attempt to fix sprockets 3.0.0 compatibility issue
