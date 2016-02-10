@@ -1,5 +1,8 @@
 # Changelog
 
+##1.2.1
+- ADD ngannotate v1.2.1
+
 ##v1.0.3
 - ADD ngannotate v1.0.2
 
